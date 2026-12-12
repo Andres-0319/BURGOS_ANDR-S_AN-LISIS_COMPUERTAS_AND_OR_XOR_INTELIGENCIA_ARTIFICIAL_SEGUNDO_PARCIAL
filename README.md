@@ -1,1 +1,1 @@
-# BURGOS_ANDR-S_AN-LISIS_COMPUERTAS_AND_OR_XOR_INTELIGENCIA_ARTIFICIAL_SEGUNDO_PARCIAL
+Este es un trabajo de compuertas del perceptrón de la asignatura de Inteligencia Artificial, Desarrollado por el estudiante Jorge Andrés Burgos Galarza. En el archivo con nombre de "Burgos_Andrés_Segundo_parcial_Práctica_4_Compuertas_Perceptrón.ipynb", se encuentra el desarrollo completo del trabajo correspondiente en el entorno de Google Colab.
